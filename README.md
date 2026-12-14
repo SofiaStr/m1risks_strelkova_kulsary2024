@@ -1,34 +1,26 @@
 # Project about Flood in Kulsary, Kazakhstan (2024)
 
-Simple overview of use/purpose.
-
 ## Question
 
-An in-depth paragraph about your project and overview of use.
+In 2024, how fast did the flooded area in Kulsary, Kazakhstan expand and recede, based on Sentinel-1 SAR satellite imagery?
 
 ## Hypothesis
 
-* Describe any prerequisites, libraries, OS version, etc., needed before installing program.
-* ex. Windows 10
-
+It is possible to perform such a quantitative analysis using only AI coding capacity.
 ```
 code blocks for commands
 ```
-
 ## Check
 
-Any advise for common problems or issues.
+Hypothesis was not confirmed. The results significantly differ from measurement error. For flood analysis, with AI coding abilities, it would be difficult to do such a project without using other tools.
 ```
 command to run if program contains helper info
 ```
 
 ## Author
 
-Contributors names and contact info
+Sofia Strelkova (M1 RISKS, 2026)
 
-ex. Dominique Pizzie  
-ex. [@DomPizzie](https://twitter.com/dompizzie)
+## AI use
 
-## Refernces
-
-https://2gis.kz/
+ChatGPT and Gemini were used for text drafting, bibliographic analysis, code generation or explanation.
